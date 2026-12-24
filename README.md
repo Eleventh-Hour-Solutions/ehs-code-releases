@@ -14,4 +14,8 @@ Choose your operating system in the website installation guide. Downloading an i
 
 This repository distributes installers and their SHA-256 checksums. The guide identifies the current version and features available for each platform. Releases are unsigned unless their release notes explicitly say otherwise.
 
-Application source repositories are maintained separately. EHS-owned software and branding are proprietary; bundled third-party components retain their licenses and notices. See the notices included in each application and the accompanying source materials where required.
+## Licenses
+
+EHS Code includes software from T3 Code, Copyright (c) 2026 T3 Tools Inc., used under the MIT License. The full text is in [T3-CODE-LICENSE.txt](T3-CODE-LICENSE.txt). EHS Code is an unofficial app. It is not made, endorsed or supported by T3 Tools Inc., Anthropic or OpenAI.
+
+Application source repositories are maintained separately. EHS-owned software and branding are proprietary. The other open-source parts keep their own licenses. To read them in the current app, open Settings, then About, then View licenses. Each release also carries the source of the HEIC picture library, in the file whose name ends in `library-source.tar.gz`.
